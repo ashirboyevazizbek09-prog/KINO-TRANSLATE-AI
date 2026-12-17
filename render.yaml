@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kino-translate-ai
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
